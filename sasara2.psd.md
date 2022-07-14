@@ -9,6 +9,6 @@ sasara2.psd
 | --- | --- | --- | --- |
 | File Header | 0000 0000 | 0000 0019 | 26 |
 | ColorMode | 0000 001A | 0000 001D | 4 + 0 |
-| Image Resources | 0000 001E | 0000 00 | 4 + 2084 |
-| Layer and Mask |  |  | |
+| Image Resources | 0000 001E | 0000 0843 | 4 + 2084 |
+| Layer and Mask | 0000 0844 |  | |
 | Image Data | |  | |
