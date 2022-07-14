@@ -1,3 +1,8 @@
+- https://www.adobe.com/devnet-apps/photoshop/fileformatashtml
+- http://ash.jp/code/unitbl21.htm
+
+---
+
 sasara2.psd
 
 | セクション | 開始位置 | 終了位置 | バイナリサイズ(bytes) |
